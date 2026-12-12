@@ -1,0 +1,7 @@
+# mpv runtime/cache (machine-specific)
+mpv/portable_config/cache/
+mpv/portable_config/watch_later/
+mpv/portable_config/*.log
+*.log
+.DS_Store
+Thumbs.db
